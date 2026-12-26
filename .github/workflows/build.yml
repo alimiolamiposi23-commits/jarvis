@@ -1,5 +1,7 @@
 name: Build JARVIS APK
 on: [push, workflow_dispatch]
+permissions:
+  contents: write
 
 jobs:
   apk:
@@ -377,4 +379,4 @@ jobs:
                           }
                           case "open": return openApp(a);
                           case "call":
-                          case "sms":
+                
